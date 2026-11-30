@@ -1,0 +1,932 @@
+/* ======================================== */
+/* CASE STUDY - GENERAL LAYOUT */
+/* ======================================== */
+
+.case-study {
+    width: 100%;
+
+    max-width: 1600px;
+
+    margin: 0 auto;
+
+    padding: 90px 5% 60px;
+}
+
+
+/* ======================================== */
+/* CATEGORY + BACK TO WORK */
+/* ======================================== */
+
+.case-topline {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 35px;
+}
+
+
+.case-category {
+    margin: 0;
+
+    font-size: 17px;
+
+    line-height: 1.4;
+
+    color: #e2d7e6;
+}
+
+
+.back-link {
+    display: inline-block;
+
+    color: white;
+
+    font-size: 18px;
+
+    text-decoration: none;
+
+    padding-bottom: 5px;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.4);
+
+    transition: opacity 0.25s ease;
+}
+
+
+.back-link:hover {
+    opacity: 0.5;
+}
+
+
+.case-topline .back-link {
+    flex-shrink: 0;
+}
+
+
+/* ======================================== */
+/* PROJECT TITLE */
+/* ======================================== */
+
+.case-intro h1 {
+    margin: 0;
+
+    font-family:
+        "Dela Gothic One",
+        sans-serif;
+
+    font-size:
+        clamp(52px, 6vw, 90px);
+
+    font-weight: 400;
+
+    line-height: 1.1;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ======================================== */
+/* PROJECT SUBTITLE */
+/* ======================================== */
+
+.case-subtitle {
+    max-width: 1000px;
+
+    margin: 25px 0 0;
+
+    font-size:
+        clamp(24px, 2.5vw, 36px);
+
+    font-weight: 400;
+
+    line-height: 1.35;
+}
+
+
+/* ======================================== */
+/* SHORT INTRODUCTION */
+/* ======================================== */
+
+.case-lead {
+    max-width: 950px;
+
+    margin: 25px 0 30px;
+
+    font-size:
+        clamp(20px, 1.8vw, 28px);
+
+    line-height: 1.5;
+
+    color: #ede5ef;
+}
+
+
+/* ======================================== */
+/* FIGMA PROTOTYPE LINK */
+/* ======================================== */
+
+.prototype-link {
+    display: inline-block;
+
+    margin: 15px 0 45px;
+
+    padding-bottom: 7px;
+
+    color: white;
+
+    font-size:
+        clamp(18px, 1.7vw, 24px);
+
+    line-height: 1.4;
+
+    font-weight: 500;
+
+    text-decoration: none;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.5);
+
+    transition: opacity 0.25s ease;
+}
+
+
+.prototype-link:hover {
+    opacity: 0.55;
+}
+
+
+/* ======================================== */
+/* MAIN PROJECT IMAGE */
+/* ======================================== */
+
+.case-hero {
+    width: 100%;
+
+    margin: 0;
+
+    overflow: hidden;
+
+    background: #e5ecd9;
+}
+
+
+.case-hero img {
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* ======================================== */
+/* PROJECT INFORMATION */
+/* ======================================== */
+
+.case-meta {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 30px;
+
+    margin: 50px 0 40px;
+}
+
+
+.case-meta > div {
+    min-width: 0;
+}
+
+
+.case-meta dt {
+    margin: 0 0 12px;
+
+    font-size: 16px;
+
+    color: #cbb8d1;
+}
+
+
+.case-meta dd {
+    margin: 0;
+
+    font-size:
+        clamp(18px, 1.6vw, 23px);
+
+    font-weight: 500;
+
+    line-height: 1.45;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ======================================== */
+/* PROJECT SCOPE */
+/* ======================================== */
+
+.case-scope {
+    max-width: 850px;
+
+    margin: 0 0 90px;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+
+    color: #ede5ef;
+}
+
+
+/* ======================================== */
+/* CASE STUDY SECTIONS */
+/* ======================================== */
+
+.case-section {
+    width: 100%;
+
+    padding: 65px 0 85px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.22);
+}
+
+
+/* ======================================== */
+/* SECTION TITLES */
+/* ======================================== */
+
+.case-section h2 {
+    margin: 0 0 35px;
+
+    font-family:
+        "Dela Gothic One",
+        sans-serif;
+
+    font-size:
+        clamp(28px, 3vw, 44px);
+
+    font-weight: 400;
+
+    line-height: 1.25;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ======================================== */
+/* SECTION TEXT */
+/* ======================================== */
+
+.case-section p {
+    max-width: 900px;
+
+    margin: 0 0 25px;
+
+    font-size:
+        clamp(17px, 1.4vw, 21px);
+
+    line-height: 1.65;
+
+    color: #ede5ef;
+}
+
+
+/* ======================================== */
+/* SMALL SECTION TITLES */
+/* ======================================== */
+
+.case-small-title {
+    margin: 45px 0 25px;
+
+    font-size:
+        clamp(22px, 2vw, 30px);
+
+    font-weight: 500;
+
+    line-height: 1.3;
+}
+
+
+/* ======================================== */
+/* DESIGN CHALLENGE */
+/* ======================================== */
+
+.design-question {
+    max-width: 1100px;
+
+    margin-top: 55px;
+
+    padding: 20px 0 20px 30px;
+
+    border-left:
+        2px solid rgba(255, 255, 255, 0.4);
+}
+
+
+.design-question span {
+    display: block;
+
+    margin-bottom: 20px;
+
+    font-size: 15px;
+
+    color: #cbb8d1;
+}
+
+
+.design-question h3 {
+    margin: 0;
+
+    font-size:
+        clamp(26px, 3vw, 44px);
+
+    font-weight: 400;
+
+    line-height: 1.35;
+}
+
+
+/* ======================================== */
+/* RESEARCH METHODS */
+/* ======================================== */
+
+.research-methods {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin: 0 0 40px;
+}
+
+
+.research-methods span {
+    padding: 10px 17px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.3);
+
+    border-radius: 100px;
+
+    font-size: 15px;
+
+    line-height: 1.3;
+}
+
+
+/* ======================================== */
+/* IMAGES */
+/* ======================================== */
+
+.case-visual {
+    width: 100%;
+
+    min-width: 0;
+
+    margin: 45px 0 0;
+}
+
+
+.case-visual img {
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+.case-visual figcaption {
+    margin-top: 15px;
+
+    max-width: 850px;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    color: #cbb8d1;
+}
+
+
+/* ======================================== */
+/* TWO IMAGES SIDE BY SIDE */
+/* ======================================== */
+
+.case-visual-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+
+    align-items: start;
+
+    margin-top: 45px;
+}
+
+
+.case-visual-grid .case-visual {
+    margin: 0;
+}
+
+
+/* ======================================== */
+/* RESEARCH INSIGHTS TABLE */
+/* ======================================== */
+
+.insights-table-wrapper {
+    width: 100%;
+
+    margin: 55px 0;
+}
+
+
+.insights-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    table-layout: fixed;
+
+    text-align: left;
+}
+
+
+.insights-table th {
+    width: 50%;
+
+    padding: 20px 25px 25px 0;
+
+    font-size:
+        clamp(20px, 1.8vw, 27px);
+
+    font-weight: 500;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.4);
+}
+
+
+.insights-table td {
+    padding: 25px 25px 25px 0;
+
+    vertical-align: top;
+
+    font-size:
+        clamp(17px, 1.4vw, 21px);
+
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+
+    border-bottom:
+        1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.insights-table td:first-child {
+    color: #d7c6de;
+}
+
+
+.insights-table th:last-child,
+.insights-table td:last-child {
+    padding-left: 35px;
+}
+
+
+/* ======================================== */
+/* CONCEPT KEYWORDS */
+/* ======================================== */
+
+.concept-keywords {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 35px;
+}
+
+
+.concept-keywords span {
+    padding: 10px 20px;
+
+    border:
+        1px solid rgba(255, 255, 255, 0.3);
+
+    border-radius: 100px;
+
+    font-size: 17px;
+}
+
+
+/* ======================================== */
+/* INDIVIDUAL APP FEATURES */
+/* ======================================== */
+
+.feature-section {
+    margin-top: 85px;
+}
+
+
+.feature-section h3 {
+    margin: 0 0 20px;
+
+    font-size:
+        clamp(26px, 2.7vw, 40px);
+
+    font-weight: 500;
+
+    line-height: 1.2;
+}
+
+
+.feature-section p {
+    margin-bottom: 30px;
+}
+
+
+.feature-section .case-visual {
+    margin-top: 30px;
+}
+
+
+/* ======================================== */
+/* FINAL PROJECT STATEMENT */
+/* ======================================== */
+
+.case-quote {
+    max-width: 1100px;
+
+    margin: 60px 0 45px;
+
+    padding-left: 30px;
+
+    border-left:
+        2px solid rgba(255, 255, 255, 0.4);
+
+    font-size:
+        clamp(28px, 3.2vw, 48px);
+
+    font-weight: 400;
+
+    line-height: 1.35;
+}
+
+
+/* ======================================== */
+/* BOTTOM NAVIGATION */
+/* ======================================== */
+
+.case-bottom {
+    display: flex;
+
+    justify-content: flex-start;
+
+    padding-top: 35px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.22);
+}
+
+
+/* ======================================== */
+/* FOOTER */
+/* TEXT ABOVE / ICON BELOW */
+/* ======================================== */
+
+body > .contact .contact-link {
+    display: inline-flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+}
+/* FULL-WIDTH PROJECT INTRODUCTION */
+
+.case-study .case-intro .case-lead {
+    width: 100%;
+    max-width: none;
+
+    font-size: clamp(20px, 1.8vw, 28px);
+    font-weight: 400;
+    line-height: 1.5;
+
+    margin: 25px 0 35px;
+
+    color: #ede5ef;
+}
+
+@media (max-width: 750px) {
+    .case-study .case-intro .case-lead {
+        font-size: 18px;
+    }
+}
+
+/* ======================================== */
+/* TABLET */
+/* ======================================== */
+
+@media (max-width: 1000px) {
+
+    .case-meta {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 35px;
+    }
+
+}
+
+
+/* ======================================== */
+/* MOBILE */
+/* ======================================== */
+
+@media (max-width: 750px) {
+
+
+    /* GENERAL */
+
+    .case-study {
+        padding: 60px 20px 40px;
+    }
+
+
+    /* CATEGORY + BACK LINK */
+
+    .case-topline {
+        flex-wrap: wrap;
+
+        gap: 15px;
+
+        margin-bottom: 30px;
+    }
+
+    .case-topline .back-link {
+        margin-left: auto;
+    }
+
+    .case-category {
+        font-size: 14px;
+    }
+
+    .back-link {
+        font-size: 15px;
+    }
+
+
+    /* PROJECT TITLE */
+
+    .case-intro h1 {
+        font-size:
+            clamp(42px, 12vw, 62px);
+    }
+
+    .case-subtitle {
+        margin-top: 20px;
+
+        font-size: 24px;
+    }
+
+    .case-lead .case-lead {
+    width: 100%;
+
+    max-width: none;
+
+    margin: 25px 0 45px;
+
+    font-size: clamp(20px, 1.8vw, 28px);
+
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    color: #ede5ef;
+}
+
+    .prototype-link {
+        font-size: 17px;
+
+        margin-bottom: 30px;
+    }
+
+
+    /* PROJECT INFORMATION */
+
+    .case-meta {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 25px 20px;
+
+        margin: 35px 0;
+    }
+
+    .case-meta dt {
+        font-size: 14px;
+    }
+
+    .case-meta dd {
+        font-size: 17px;
+    }
+
+    .case-scope .case-scope {
+    width: 100%;
+
+    max-width: 900px;
+
+    margin: 0 0 15px;
+
+    font-size: clamp(17px, 1.4vw, 21px);
+
+    font-weight: 400;
+
+    line-height: 1.65;
+
+    color: #ede5ef;
+}
+
+
+    /* CASE STUDY SECTIONS */
+
+    .case-section {
+        padding: 40px 0 55px;
+    }
+
+    .case-section h2 {
+        font-size:
+            clamp(25px, 6vw, 35px);
+
+        margin-bottom: 25px;
+    }
+
+    .case-section p {
+        font-size: 17px;
+    }
+
+    .case-small-title {
+        font-size: 23px;
+
+        margin-top: 35px;
+    }
+
+
+    /* DESIGN QUESTION */
+
+    .design-question {
+        padding-left: 20px;
+
+        margin-top: 35px;
+    }
+
+    .design-question h3 {
+        font-size: 27px;
+    }
+
+
+    /* RESEARCH METHODS */
+
+    .research-methods {
+        gap: 8px;
+
+        margin-bottom: 30px;
+    }
+
+    .research-methods span {
+        font-size: 13px;
+
+        padding: 8px 12px;
+    }
+
+
+    /* VISUALS */
+
+    .case-visual {
+        margin-top: 30px;
+    }
+
+    .case-visual figcaption {
+        font-size: 13px;
+
+        margin-top: 10px;
+    }
+
+    .case-visual-grid {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        margin-top: 30px;
+    }
+
+
+    /* INSIGHTS TABLE */
+
+    .insights-table-wrapper {
+        margin: 35px 0;
+    }
+
+    .insights-table th {
+        font-size: 18px;
+
+        padding: 15px 10px 15px 0;
+    }
+
+    .insights-table td {
+        font-size: 15px;
+
+        padding: 18px 10px 18px 0;
+    }
+
+    .insights-table th:last-child,
+    .insights-table td:last-child {
+        padding-left: 15px;
+    }
+
+
+    /* CONCEPT KEYWORDS */
+
+    .concept-keywords {
+        gap: 8px;
+    }
+
+    .concept-keywords span {
+        font-size: 14px;
+
+        padding: 8px 14px;
+    }
+
+
+    /* APP FEATURES */
+
+    .feature-section {
+        margin-top: 50px;
+    }
+
+    .feature-section h3 {
+        font-size: 27px;
+    }
+
+
+    /* FINAL STATEMENT */
+
+    .case-quote {
+        margin: 40px 0 30px;
+
+        padding-left: 20px;
+
+        font-size: 29px;
+    }
+
+}
+
+
+/* ======================================== */
+/* SMALL MOBILE SCREENS */
+/* ======================================== */
+
+@media (max-width: 400px) {
+
+    .case-meta {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* INTRODUCTION PROTOTYPE LINK */
+
+.case-intro > .prototype-link {
+    margin: 10px 0 80px;
+}
+
+@media (max-width: 750px) {
+
+    .case-scope {
+        margin-bottom: 15px;
+    }
+
+    .case-intro > .prototype-link {
+        margin-bottom: 45px;
+    }
+
+}

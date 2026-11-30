@@ -9,20 +9,15 @@
     box-sizing: border-box;
 }
 
-
 html {
     scroll-behavior: smooth;
 }
 
-
 body {
     margin: 0;
-
     padding-top: 78px;
 
-    font-family:
-        "Archivo",
-        sans-serif;
+    font-family: "Archivo", sans-serif;
 
     background:
         radial-gradient(
@@ -37,11 +32,9 @@ body {
     overflow-x: hidden;
 }
 
-
 a {
     color: inherit;
 }
-
 
 
 /* ======================================== */
@@ -66,17 +59,10 @@ a {
 
     padding: 0 4%;
 
-    background:
-        rgba(
-            42,
-            8,
-            53,
-            0.78
-        );
+    background: rgba(42, 8, 53, 0.78);
 
     backdrop-filter: blur(12px);
 }
-
 
 .logo {
     color: white;
@@ -88,28 +74,23 @@ a {
     font-size: 16px;
 }
 
-
 nav {
     display: flex;
 
     gap: 40px;
 }
 
-
 nav a {
     color: white;
 
     text-decoration: none;
 
-    transition:
-        opacity 0.25s ease;
+    transition: opacity 0.25s ease;
 }
-
 
 nav a:hover {
     opacity: 0.5;
 }
-
 
 
 /* ======================================== */
@@ -126,7 +107,6 @@ nav a:hover {
     overflow: hidden;
 }
 
-
 .arc-stage {
     position: relative;
 
@@ -134,7 +114,6 @@ nav a:hover {
 
     min-height: 1080px;
 }
-
 
 
 /* ======================================== */
@@ -147,8 +126,7 @@ nav a:hover {
     top: 10px;
     left: 50%;
 
-    transform:
-        translateX(-50%);
+    transform: translateX(-50%);
 
     width: 108vw;
 
@@ -160,43 +138,31 @@ nav a:hover {
 }
 
 
-
 /* ======================================== */
 /* ARC TEXT */
 /* ======================================== */
 
 .arc-title {
-    font-family:
-        "Dela Gothic One",
-        sans-serif;
+    font-family: "Dela Gothic One", sans-serif;
 
-    font-size:
-        clamp(
-            78px,
-            6.4vw,
-            120px
-        );
+    font-size: clamp(78px, 6.4vw, 120px);
 
     fill: #f8f1fa;
 
     letter-spacing: 1px;
 }
 
-
 #arcText {
-    pointer-events:
-        visiblePainted;
+    pointer-events: visiblePainted;
 
     cursor: default;
 }
-
 
 .arc-measure {
     visibility: hidden;
 
     pointer-events: none;
 }
-
 
 
 /* ======================================== */
@@ -209,16 +175,11 @@ nav a:hover {
     top: 410px;
     left: 50%;
 
-    transform:
-        translateX(-50%);
+    transform: translateX(-50%);
 
     z-index: 10;
 
-    width:
-        min(
-            1100px,
-            90%
-        );
+    width: min(1100px, 90%);
 
     display: flex;
 
@@ -229,7 +190,6 @@ nav a:hover {
     gap: 45px;
 }
 
-
 .hero-description {
     margin: 0;
 
@@ -237,12 +197,7 @@ nav a:hover {
 
     text-align: center;
 
-    font-size:
-        clamp(
-            24px,
-            2vw,
-            32px
-        );
+    font-size: clamp(24px, 2vw, 32px);
 
     line-height: 1.4;
 
@@ -250,19 +205,13 @@ nav a:hover {
 }
 
 
-
 /* ======================================== */
 /* SELECTED WORK AREA */
 /* ======================================== */
 
 .selected-area {
-    width:
-        min(
-            950px,
-            90vw
-        );
+    width: min(950px, 90vw);
 }
-
 
 .selected-work-link {
     display: block;
@@ -276,7 +225,6 @@ nav a:hover {
 }
 
 
-
 /* ======================================== */
 /* SELECTED WORK RECTANGLE */
 /* ======================================== */
@@ -286,8 +234,7 @@ nav a:hover {
 
     width: 100%;
 
-    aspect-ratio:
-        16 / 7;
+    aspect-ratio: 16 / 7;
 
     min-height: 360px;
 
@@ -297,16 +244,12 @@ nav a:hover {
 
     cursor: pointer;
 
-    transition:
-        transform 0.35s ease;
+    transition: transform 0.35s ease;
 }
-
 
 .selected-work:hover {
-    transform:
-        scale(0.988);
+    transform: scale(0.988);
 }
-
 
 
 /* ======================================== */
@@ -320,23 +263,14 @@ nav a:hover {
     display: flex;
 
     transition:
-        transform
-        0.55s
-        cubic-bezier(
-            0.65,
-            0,
-            0.35,
-            1
-        );
+        transform 0.55s
+        cubic-bezier(0.65, 0, 0.35, 1);
 
     will-change: transform;
 }
 
-
 .selected-slide {
-    flex:
-        0 0
-        100%;
+    flex: 0 0 100%;
 
     width: 100%;
     height: 100%;
@@ -345,7 +279,6 @@ nav a:hover {
 
     display: block;
 }
-
 
 
 /* ======================================== */
@@ -363,7 +296,6 @@ nav a:hover {
     margin-top: 6px;
 }
 
-
 .hero-bottom-links a {
     color: white;
 
@@ -374,23 +306,14 @@ nav a:hover {
     padding-bottom: 4px;
 
     border-bottom:
-        1px solid
-        rgba(
-            255,
-            255,
-            255,
-            0.4
-        );
+        1px solid rgba(255, 255, 255, 0.4);
 
-    transition:
-        opacity 0.25s ease;
+    transition: opacity 0.25s ease;
 }
-
 
 .hero-bottom-links a:hover {
     opacity: 0.5;
 }
-
 
 
 /* ======================================== */
@@ -398,11 +321,13 @@ nav a:hover {
 /* ======================================== */
 
 .disciplines {
-    padding:
-        65px 5%
-        110px;
+    padding: 65px 5% 110px;
 }
 
+
+/* ======================================== */
+/* THREE CATEGORY GRID */
+/* ======================================== */
 
 .disciplines-grid {
     width: 100%;
@@ -410,14 +335,14 @@ nav a:hover {
     display: grid;
 
     grid-template-columns:
-        repeat(
-            4,
-            minmax(0, 1fr)
-        );
+        repeat(3, minmax(0, 1fr));
 
     gap: 30px;
-}
 
+    margin: 0 auto;
+
+    align-items: start;
+}
 
 
 /* ======================================== */
@@ -442,7 +367,6 @@ nav a:hover {
 }
 
 
-
 /* ======================================== */
 /* DISCIPLINE VISUAL */
 /* ======================================== */
@@ -450,12 +374,7 @@ nav a:hover {
 .discipline-visual {
     width: 100%;
 
-    height:
-        clamp(
-            150px,
-            14vw,
-            215px
-        );
+    height: clamp(150px, 14vw, 215px);
 
     display: flex;
 
@@ -467,14 +386,8 @@ nav a:hover {
     overflow: visible;
 }
 
-
 .discipline-visual img {
-    width:
-        clamp(
-            120px,
-            11vw,
-            180px
-        );
+    width: clamp(120px, 11vw, 180px);
 
     height: auto;
 
@@ -484,36 +397,47 @@ nav a:hover {
 
     display: block;
 
-    transition:
-        transform 0.5s ease;
+    transition: transform 0.5s ease;
 }
-
 
 .discipline-card:hover
 .discipline-visual img {
-    transform:
-        scale(1.05);
+    transform: scale(1.05);
 }
 
 
-.discipline-card h2 {
-    margin:
-        10px
-        0
-        0;
+/* ======================================== */
+/* DISCIPLINE TITLES */
+/* ======================================== */
 
-    font-size:
-        clamp(
-            20px,
-            1.7vw,
-            27px
-        );
+.discipline-card h2 {
+    margin: 10px 0 0;
+
+    font-size: clamp(20px, 1.7vw, 27px);
 
     font-weight: 400;
 
     text-align: center;
 }
 
+
+/* ======================================== */
+/* DISCIPLINE SUBTITLES */
+/* ======================================== */
+
+.discipline-subtitle {
+    margin: 10px 0 0;
+
+    max-width: 330px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    opacity: 0.65;
+}
 
 
 /* ======================================== */
@@ -523,15 +447,13 @@ nav a:hover {
 .contact {
     min-height: 250px;
 
-    padding:
-        80px 20px;
+    padding: 80px 20px;
 
     display: flex;
 
     align-items: center;
     justify-content: center;
 }
-
 
 .contact-links {
     display: flex;
@@ -541,7 +463,6 @@ nav a:hover {
 
     gap: 65px;
 }
-
 
 
 /* ======================================== */
@@ -565,32 +486,24 @@ nav a:hover {
 
     font-size: 18px;
 
-    transition:
-        opacity 0.25s ease;
+    transition: opacity 0.25s ease;
 }
-
 
 .contact-link:hover {
     opacity: 0.5;
 }
 
-
 .contact-label {
     padding-bottom: 5px;
 
     border-bottom:
-        1px solid
-        rgba(
-            255,
-            255,
-            255,
-            0.4
-        );
+        1px solid rgba(255, 255, 255, 0.4);
 }
 
 
-
+/* ======================================== */
 /* EMAIL ICON */
+/* ======================================== */
 
 .contact-icon {
     width: 24px;
@@ -610,8 +523,9 @@ nav a:hover {
 }
 
 
-
+/* ======================================== */
 /* LINKEDIN ICON */
+/* ======================================== */
 
 .linkedin-mark {
     width: 24px;
@@ -622,15 +536,11 @@ nav a:hover {
     align-items: center;
     justify-content: center;
 
-    border:
-        1.5px solid
-        currentColor;
+    border: 1.5px solid currentColor;
 
     border-radius: 2px;
 
-    font-family:
-        Arial,
-        sans-serif;
+    font-family: Arial, sans-serif;
 
     font-size: 13px;
 
@@ -640,7 +550,6 @@ nav a:hover {
 
     flex-shrink: 0;
 }
-
 
 
 /* ======================================== */
@@ -659,19 +568,12 @@ nav a:hover {
 
     overflow: hidden;
 
-    clip:
-        rect(
-            0,
-            0,
-            0,
-            0
-        );
+    clip: rect(0, 0, 0, 0);
 
     white-space: nowrap;
 
     border: 0;
 }
-
 
 
 /* ======================================== */
@@ -693,40 +595,18 @@ nav a:hover {
 
     border-radius: 50%;
 
-    transform:
-        translate(
-            -50%,
-            -50%
-        );
+    transform: translate(-50%, -50%);
 
     background:
         radial-gradient(
             circle,
-
-            rgba(
-                255,
-                190,
-                250,
-                0.25
-            )
-            0%,
-
-            rgba(
-                213,
-                130,
-                255,
-                0.10
-            )
-            40%,
-
-            transparent
-            70%
+            rgba(255, 190, 250, 0.25) 0%,
+            rgba(213, 130, 255, 0.10) 40%,
+            transparent 70%
         );
 
-    filter:
-        blur(5px);
+    filter: blur(5px);
 }
-
 
 
 /* ======================================== */
@@ -742,23 +622,14 @@ nav a:hover {
 
     pointer-events: none;
 
-    background:
-        #ffd8fb;
+    background: #ffd8fb;
 
     box-shadow:
-        0 0 6px
-        #ff9df5,
+        0 0 6px #ff9df5,
+        0 0 12px #db7cff;
 
-        0 0 12px
-        #db7cff;
-
-    animation:
-        particleFade
-        0.7s
-        ease-out
-        forwards;
+    animation: particleFade 0.7s ease-out forwards;
 }
-
 
 @keyframes particleFade {
 
@@ -766,13 +637,9 @@ nav a:hover {
         opacity: 1;
 
         transform:
-            translate(
-                0,
-                0
-            )
+            translate(0, 0)
             scale(1);
     }
-
 
     to {
         opacity: 0;
@@ -788,42 +655,36 @@ nav a:hover {
 }
 
 
-
 /* ======================================== */
 /* MOBILE */
 /* ======================================== */
 
-@media
-(max-width: 750px) {
-
+@media (max-width: 750px) {
 
     body {
         padding-top: 68px;
     }
 
 
+    /* HEADER */
+
     .site-header {
         height: 68px;
 
-        padding:
-            0 18px;
+        padding: 0 18px;
     }
-
 
     .logo {
         font-size: 12px;
     }
 
-
     nav {
         gap: 13px;
     }
 
-
     nav a {
         font-size: 12px;
     }
-
 
 
     /* HERO */
@@ -832,11 +693,9 @@ nav a:hover {
         min-height: 920px;
     }
 
-
     .arc-stage {
         min-height: 900px;
     }
-
 
     .arc-svg {
         width: 180vw;
@@ -846,11 +705,9 @@ nav a:hover {
         top: 25px;
     }
 
-
     .arc-title {
         font-size: 80px;
     }
-
 
     .hero-center {
         top: 340px;
@@ -860,13 +717,11 @@ nav a:hover {
         gap: 35px;
     }
 
-
     .hero-description {
         max-width: 340px;
 
         font-size: 18px;
     }
-
 
 
     /* SELECTED WORK */
@@ -875,59 +730,42 @@ nav a:hover {
         width: 90vw;
     }
 
-
     .selected-work {
         min-height: 240px;
 
-        aspect-ratio:
-            4 / 3;
+        aspect-ratio: 4 / 3;
     }
-
 
     .hero-bottom-links {
         margin-top: 4px;
     }
-
 
     .hero-bottom-links a {
         font-size: 15px;
     }
 
 
-
     /* DISCIPLINES */
 
     .disciplines {
-        padding:
-            60px 20px
-            90px;
+        padding: 60px 20px 90px;
     }
-
 
     .disciplines-grid {
-        grid-template-columns:
-            1fr 1fr;
+        grid-template-columns: 1fr;
 
-        gap:
-            38px 18px;
+        gap: 45px;
     }
-
 
     .discipline-visual {
         height: 125px;
     }
 
-
     .discipline-visual img {
-        width:
-            min(
-                105px,
-                75%
-            );
+        width: min(105px, 75%);
 
         max-height: 115px;
     }
-
 
     .discipline-card h2 {
         margin-top: 8px;
@@ -936,21 +774,17 @@ nav a:hover {
     }
 
 
-
     /* CONTACT */
 
     .contact {
         min-height: 220px;
 
-        padding:
-            70px 20px;
+        padding: 70px 20px;
     }
-
 
     .contact-links {
         gap: 35px;
     }
-
 
     .contact-link {
         gap: 7px;
@@ -958,18 +792,15 @@ nav a:hover {
         font-size: 17px;
     }
 
-
     .contact-icon,
     .linkedin-mark {
         width: 21px;
         height: 21px;
     }
 
-
     .linkedin-mark {
         font-size: 11px;
     }
-
 
 
     /* NO CURSOR EFFECT */
